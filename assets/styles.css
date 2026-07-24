@@ -1,120 +1,259 @@
-/* ---------------------------------------------------------------
-   styles.css
-   Custom styling for the AI Nutrition & Meal Recommendation System.
-   Applies a clean, professional, health-oriented green/white theme.
------------------------------------------------------------------- */
+/* ==========================================================
+   AI Nutrition & Meal Recommendation System
+   Premium Green Theme
+========================================================== */
 
 :root {
     --primary-green: #2E8B57;
     --dark-green: #1F4E3D;
     --light-green: #E8F5EE;
     --accent-orange: #FF8C42;
-    --text-dark: #1E1E1E;
+
+    --background: #F7FAF8;
+    --card-bg: #FFFFFF;
+
+    --text: #222222;
+    --text-light: #555555;
+
+    --border: #DDE8E1;
 }
 
-/* Main app background */
+/* ===========================
+   Main App
+=========================== */
+
 .stApp {
-    background-color: #FAFDFB;
+    background: var(--background);
+    color: var(--text);
 }
 
-/* Headings */
-h1, h2, h3 {
-    color: var(--dark-green);
-    font-family: 'Segoe UI', sans-serif;
+/* ===========================
+   Headings
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--dark-green) !important;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 700;
 }
 
-/* Sidebar */
+/* ===========================
+   Paragraphs
+=========================== */
+
+p,
+span,
+label,
+div {
+    color: var(--text);
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
 section[data-testid="stSidebar"] {
-    background-color: var(--light-green);
-    border-right: 1px solid #d5e8dd;
+    background: var(--light-green);
+    border-right: 1px solid var(--border);
 }
 
-section[data-testid="stSidebar"] h1,
-section[data-testid="stSidebar"] h2,
-section[data-testid="stSidebar"] h3 {
-    color: var(--dark-green);
+section[data-testid="stSidebar"] * {
+    color: var(--dark-green) !important;
 }
 
-/* Metric cards */
+/* ===========================
+   Metric Cards
+=========================== */
+
 div[data-testid="stMetric"] {
-    background-color: white;
-    border: 1px solid #e3ede7;
-    border-radius: 12px;
-    padding: 14px 10px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.06);
 }
+
+/* Metric Value */
+
+div[data-testid="stMetricValue"] {
+    color: #222222 !important;
+    font-size: 34px !important;
+    font-weight: 700 !important;
+}
+
+/* Metric Label */
 
 div[data-testid="stMetricLabel"] {
-    color: var(--dark-green);
+    color: var(--dark-green) !important;
+    font-size: 15px !important;
     font-weight: 600;
 }
 
-/* Buttons */
-.stButton > button, .stDownloadButton > button {
-    background-color: var(--primary-green);
-    color: white;
-    border-radius: 8px;
-    border: none;
-    padding: 0.55em 1.4em;
-    font-weight: 600;
-    transition: all 0.2s ease-in-out;
-}
+/* ===========================
+   Buttons
+=========================== */
 
-.stButton > button:hover, .stDownloadButton > button:hover {
-    background-color: var(--dark-green);
-    transform: translateY(-1px);
-}
+.stButton>button,
+.stDownloadButton>button {
 
-/* Success / error boxes already themed by Streamlit; add slight radius */
-.stAlert {
-    border-radius: 10px;
-}
-
-/* Custom banner container */
-.banner-container {
-    background: linear-gradient(90deg, var(--primary-green), var(--dark-green));
-    padding: 22px 28px;
-    border-radius: 14px;
-    color: white;
-    margin-bottom: 20px;
-}
-
-.banner-container h1 {
+    background: var(--primary-green);
     color: white !important;
-    margin: 0;
+
+    border-radius: 10px;
+    border: none;
+
+    padding: .65rem 1.5rem;
+
+    font-weight: 600;
 }
 
-.banner-container p {
-    color: #EAF7EF;
-    margin: 4px 0 0 0;
+.stButton>button:hover,
+.stDownloadButton>button:hover{
+
+    background: var(--dark-green);
+    transition: .3s;
 }
 
-/* Card component used in pages */
-.info-card {
-    background-color: white;
-    border: 1px solid #e3ede7;
-    border-radius: 12px;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+/* ===========================
+   Inputs
+=========================== */
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div,
+.stTextArea textarea {
+
+    color: #222222 !important;
+    background: white !important;
+
 }
 
-.info-card h4 {
-    color: var(--primary-green);
-    margin-top: 0;
+/* ===========================
+   Cards
+=========================== */
+
+.info-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:0 5px 18px rgba(0,0,0,.05);
+
+    margin-bottom:18px;
 }
 
-/* Progress bar tweak */
-.stProgress > div > div > div > div {
-    background-color: var(--primary-green);
+.info-card h4{
+
+    color:var(--primary-green);
 }
 
-/* Footer */
-.app-footer {
-    text-align: center;
-    color: #7c8a84;
-    font-size: 0.85em;
-    margin-top: 30px;
-    padding-top: 14px;
-    border-top: 1px solid #e3ede7;
+/* ===========================
+   Progress Bar
+=========================== */
+
+.stProgress > div > div > div > div{
+
+    background:var(--primary-green);
+}
+
+/* ===========================
+   Banner
+=========================== */
+
+.banner-container{
+
+    background:linear-gradient(90deg,#2E8B57,#1F4E3D);
+
+    padding:24px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+}
+
+.banner-container h1{
+
+    color:white !important;
+}
+
+.banner-container p{
+
+    color:#EAF7EF !important;
+}
+
+/* ===========================
+   Alerts
+=========================== */
+
+.stAlert{
+
+    border-radius:12px;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.app-footer{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-top:30px;
+}
+
+/* ==================================================
+   IMPORTANT FIXES
+================================================== */
+
+[data-testid="stMarkdownContainer"]{
+    color:#222222 !important;
+}
+
+[data-testid="stMetricValue"] p{
+    color:#222222 !important;
+}
+
+[data-testid="stMetricLabel"] p{
+    color:#1F4E3D !important;
+}
+
+.st-emotion-cache-1wivap2,
+.st-emotion-cache-1r6slb0,
+.st-emotion-cache-16txtl3,
+.st-emotion-cache-1kyxreq{
+
+    color:#222222 !important;
+}
+
+/* Tables */
+
+table{
+
+    color:#222222 !important;
+}
+
+/* Plotly */
+
+.js-plotly-plot{
+
+    background:white;
+}
+
+/* Hide white transparency issue */
+
+*{
+
+    opacity:1 !important;
 }
