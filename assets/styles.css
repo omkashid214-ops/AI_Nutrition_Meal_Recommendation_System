@@ -1,0 +1,120 @@
+/* ---------------------------------------------------------------
+   styles.css
+   Custom styling for the AI Nutrition & Meal Recommendation System.
+   Applies a clean, professional, health-oriented green/white theme.
+------------------------------------------------------------------ */
+
+:root {
+    --primary-green: #2E8B57;
+    --dark-green: #1F4E3D;
+    --light-green: #E8F5EE;
+    --accent-orange: #FF8C42;
+    --text-dark: #1E1E1E;
+}
+
+/* Main app background */
+.stApp {
+    background-color: #FAFDFB;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--dark-green);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--light-green);
+    border-right: 1px solid #d5e8dd;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: var(--dark-green);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: white;
+    border: 1px solid #e3ede7;
+    border-radius: 12px;
+    padding: 14px 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--dark-green);
+    font-weight: 600;
+}
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button {
+    background-color: var(--primary-green);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 0.55em 1.4em;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+.stButton > button:hover, .stDownloadButton > button:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-1px);
+}
+
+/* Success / error boxes already themed by Streamlit; add slight radius */
+.stAlert {
+    border-radius: 10px;
+}
+
+/* Custom banner container */
+.banner-container {
+    background: linear-gradient(90deg, var(--primary-green), var(--dark-green));
+    padding: 22px 28px;
+    border-radius: 14px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.banner-container h1 {
+    color: white !important;
+    margin: 0;
+}
+
+.banner-container p {
+    color: #EAF7EF;
+    margin: 4px 0 0 0;
+}
+
+/* Card component used in pages */
+.info-card {
+    background-color: white;
+    border: 1px solid #e3ede7;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.info-card h4 {
+    color: var(--primary-green);
+    margin-top: 0;
+}
+
+/* Progress bar tweak */
+.stProgress > div > div > div > div {
+    background-color: var(--primary-green);
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    color: #7c8a84;
+    font-size: 0.85em;
+    margin-top: 30px;
+    padding-top: 14px;
+    border-top: 1px solid #e3ede7;
+}
