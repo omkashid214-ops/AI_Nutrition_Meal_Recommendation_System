@@ -79,8 +79,7 @@ if st.session_state.theme == "Dark":
 # HOME PAGE CONTENT
 # ---------------------------------------------------------------------------
 if os.path.exists(BANNER_PATH):
-    st.image(BANNER_PATH, use_container_width=True)
-
+    st.image(BANNER_PATH, width=1200)
 st.markdown(f"""
 <div class="banner-container">
     <h1>{APP_ICON} AI Nutrition & Meal Recommendation System</h1>
